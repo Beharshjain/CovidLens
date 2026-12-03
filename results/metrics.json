@@ -1,0 +1,22 @@
+{
+  "test_n": 120,
+  "test_accuracy": 0.825,
+  "per_class": {
+    "COVID-19": {
+      "support": 30,
+      "correct": 22
+    },
+    "Normal": {
+      "support": 30,
+      "correct": 20
+    },
+    "Pneumonia": {
+      "support": 30,
+      "correct": 28
+    },
+    "TB": {
+      "support": 30,
+      "correct": 29
+    }
+  }
+}

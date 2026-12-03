@@ -1,0 +1,14 @@
+# data (never committed - too big, and the licences are non-commercial)
+data/raw/
+data/splits/
+results/checkpoints/
+results/*.keras
+results/*.h5
+results/_upload*.png
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.cache/
+.DS_Store
+results/*.npz
