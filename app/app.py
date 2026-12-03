@@ -41,7 +41,7 @@ if not model_path.exists():
     st.stop()
 
 image = Image.open(uploaded).convert("RGB")
-st.image(image, caption="Uploaded X-ray", use_container_width=True)
+st.image(image, caption="Uploaded X-ray", width="stretch")
 
 arr = preprocess_input(np.array(image.resize((IMG_SIZE, IMG_SIZE)), dtype=np.float32)[None, ...])
 model = tf.keras.models.load_model(model_path)
@@ -61,6 +61,6 @@ tmp = ROOT / "results" / "_upload_gradcam.png"
 tmp_src = ROOT / "results" / "_upload.png"
 image.save(tmp_src)
 label, conf, _ = make_gradcam(str(tmp_src), str(tmp), model)
-st.image(str(tmp), caption=f"Grad-CAM for {label} - hot areas drove the prediction", use_container_width=True)
+st.image(str(tmp), caption=f"Grad-CAM for {label} - hot areas drove the prediction", width="stretch")
 
 st.caption("Research and education only. This is not a medical device and must not be used to diagnose or treat anyone.")
